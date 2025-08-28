@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRADING SYSTEM</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css"> 
+    <script src="script.js"></script>
+</head>
+<body class="grade">
+<section class="text-center row shadow mx-auto mt-5">
+    <div class="rounded col-lg col-sm-12 border-warning border-3 p-4 shadow" id="parent">
+        <div id="child">
+            <header class="mb-3"><marquee behavior="" direction="right"><em>Welcome to KEMS grading page, You can check your grade here.........</em></marquee></header>
+            <h2>GRADING SYSTEM</h2>
+            <div class="input-group mb-4">
+                <input type="text/number" class="form-control p-3" placeholder="Enter your score" aria-label="Enter your score" aria-describedby="button-addon2" id="userScore">
+                <button class="btn btn-outline-secondary btn-primary text-white" type="button" id="button-addon2" onclick="gradeMe()">Check</button>
+            </div>
+        </div>
+
+        <input type="text" class="form-control w-50 mx-auto" disabled placeholder="See Your Result Here" aria-label="Your Result" aria-describedby="button-addon2" id="J">
+    </div>
+</section>
+</body>
+</html>
